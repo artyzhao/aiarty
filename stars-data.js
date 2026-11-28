@@ -1,21 +1,21 @@
 window.STARS_DATA = {
-  "date": "2026-11-28",
-  "weekday": "星期六",
-  "lunar": "农历十月二十",
+  "date": "2026-11-29",
+  "weekday": "星期日",
+  "lunar": "农历十月廿一",
   "moonPhase": "亏凸月",
-  "moonIllumination": "84%",
-  "moonFraction": 0.839,
+  "moonIllumination": "79%",
+  "moonFraction": 0.7921,
   "waxing": false,
   "sky": [
     {
-      "title": "亏凸月在巨蟹",
-      "caption": "亏凸月约84%，日落后南天可见。",
+      "title": "亏凸月在狮子",
+      "caption": "亏凸月约79%，日落后南天可见。",
       "image": "stars/today-1.svg",
-      "alt": "亏凸月位于巨蟹座"
+      "alt": "亏凸月位于狮子座"
     },
     {
       "title": "天王星东天可见",
-      "caption": "天王星距日约178度，东天寻找即可。",
+      "caption": "天王星距日约177度，东天寻找即可。",
       "image": "stars/today-2.svg",
       "alt": "天王星位于东天"
     },
@@ -36,47 +36,47 @@ window.STARS_DATA = {
   "bodies": [
     {
       "name": "太阳",
-      "lon": 245.93,
+      "lon": 246.45,
       "sign": "射手",
-      "deg": 5.9,
+      "deg": 6.4,
       "label": "射手座6°",
       "meaning": "自我"
     },
     {
       "name": "月亮",
-      "lon": 113.24,
-      "sign": "巨蟹",
-      "deg": 23.2,
-      "label": "巨蟹座23°",
+      "lon": 120.7,
+      "sign": "狮子",
+      "deg": 0.7,
+      "label": "狮子座1°",
       "meaning": "情绪"
     },
     {
       "name": "水星",
-      "lon": 228.03,
+      "lon": 228.74,
       "sign": "天蝎",
-      "deg": 18.0,
-      "label": "天蝎座18°",
+      "deg": 18.7,
+      "label": "天蝎座19°",
       "meaning": "沟通"
     },
     {
       "name": "金星",
-      "lon": 206.52,
+      "lon": 206.77,
       "sign": "天秤",
-      "deg": 26.5,
+      "deg": 26.8,
       "label": "天秤座27°",
       "meaning": "感情"
     },
     {
       "name": "火星",
-      "lon": 150.86,
+      "lon": 151.06,
       "sign": "处女",
-      "deg": 0.9,
+      "deg": 1.1,
       "label": "处女座1°",
       "meaning": "行动"
     },
     {
       "name": "木星",
-      "lon": 146.69,
+      "lon": 146.71,
       "sign": "狮子",
       "deg": 26.7,
       "label": "狮子座27°",
@@ -84,15 +84,15 @@ window.STARS_DATA = {
     },
     {
       "name": "土星",
-      "lon": 7.96,
+      "lon": 7.95,
       "sign": "白羊",
-      "deg": 8.0,
+      "deg": 7.9,
       "label": "白羊座8°",
       "meaning": "责任"
     },
     {
       "name": "天王星",
-      "lon": 63.59,
+      "lon": 63.57,
       "sign": "双子",
       "deg": 3.6,
       "label": "双子座4°",
@@ -100,7 +100,7 @@ window.STARS_DATA = {
     },
     {
       "name": "海王星",
-      "lon": 1.67,
+      "lon": 1.66,
       "sign": "白羊",
       "deg": 1.7,
       "label": "白羊座2°",
@@ -108,7 +108,7 @@ window.STARS_DATA = {
     },
     {
       "name": "冥王星",
-      "lon": 303.29,
+      "lon": 303.3,
       "sign": "水瓶",
       "deg": 3.3,
       "label": "水瓶座3°",
@@ -123,8 +123,8 @@ window.STARS_DATA = {
       "nature": "顺畅",
       "tone": "easy",
       "angle": 60,
-      "sep": 59.8,
-      "orbUsed": 0.2,
+      "sep": 60.1,
+      "orbUsed": 0.1,
       "orbMax": 4.0,
       "influence": "金星六分木星，感情与机遇有机会衔接，稍动即可。"
     },
@@ -139,6 +139,30 @@ window.STARS_DATA = {
       "orbUsed": 0.3,
       "orbMax": 6.0,
       "influence": "天王星拱冥王星，变数能借转化的力，推进较顺。"
+    },
+    {
+      "a": "月亮",
+      "b": "海王星",
+      "aspect": "拱相",
+      "nature": "和谐",
+      "tone": "easy",
+      "angle": 120,
+      "sep": 119.0,
+      "orbUsed": 1.0,
+      "orbMax": 6.0,
+      "influence": "月亮拱海王星，情绪能借直觉的力，推进较顺。"
+    },
+    {
+      "a": "太阳",
+      "b": "土星",
+      "aspect": "拱相",
+      "nature": "和谐",
+      "tone": "easy",
+      "angle": 120,
+      "sep": 121.5,
+      "orbUsed": 1.5,
+      "orbMax": 6.0,
+      "influence": "太阳拱土星，自我能借责任的力，推进较顺。"
     },
     {
       "a": "海王星",
@@ -165,16 +189,28 @@ window.STARS_DATA = {
       "influence": "天王星六分海王星，变数与直觉有机会衔接，稍动即可。"
     },
     {
-      "a": "太阳",
-      "b": "土星",
-      "aspect": "拱相",
-      "nature": "和谐",
-      "tone": "easy",
-      "angle": 120,
-      "sep": 122.0,
-      "orbUsed": 2.0,
+      "a": "火星",
+      "b": "天王星",
+      "aspect": "刑相",
+      "nature": "张力",
+      "tone": "tense",
+      "angle": 90,
+      "sep": 87.5,
+      "orbUsed": 2.5,
       "orbMax": 6.0,
-      "influence": "太阳拱土星，自我能借责任的力，推进较顺。"
+      "influence": "火星刑天王星，行动和变数容易别扭，宜放慢再决定。"
+    },
+    {
+      "a": "月亮",
+      "b": "冥王星",
+      "aspect": "冲相",
+      "nature": "对峙",
+      "tone": "tense",
+      "angle": 180,
+      "sep": 177.4,
+      "orbUsed": 2.6,
+      "orbMax": 8.0,
+      "influence": "月亮冲冥王星，情绪与转化拉扯，需找中间点。"
     },
     {
       "a": "太阳",
@@ -183,10 +219,22 @@ window.STARS_DATA = {
       "nature": "对峙",
       "tone": "tense",
       "angle": 180,
-      "sep": 177.7,
-      "orbUsed": 2.3,
+      "sep": 177.1,
+      "orbUsed": 2.9,
       "orbMax": 8.0,
       "influence": "太阳冲天王星，自我与变数拉扯，需找中间点。"
+    },
+    {
+      "a": "月亮",
+      "b": "天王星",
+      "aspect": "六分相",
+      "nature": "顺畅",
+      "tone": "easy",
+      "angle": 60,
+      "sep": 57.1,
+      "orbUsed": 2.9,
+      "orbMax": 4.0,
+      "influence": "月亮六分天王星，情绪与变数有机会衔接，稍动即可。"
     },
     {
       "a": "太阳",
@@ -195,22 +243,10 @@ window.STARS_DATA = {
       "nature": "顺畅",
       "tone": "easy",
       "angle": 60,
-      "sep": 57.4,
-      "orbUsed": 2.6,
+      "sep": 56.9,
+      "orbUsed": 3.1,
       "orbMax": 4.0,
       "influence": "太阳六分冥王星，自我与转化有机会衔接，稍动即可。"
-    },
-    {
-      "a": "火星",
-      "b": "天王星",
-      "aspect": "刑相",
-      "nature": "张力",
-      "tone": "tense",
-      "angle": 90,
-      "sep": 87.3,
-      "orbUsed": 2.7,
-      "orbMax": 6.0,
-      "influence": "火星刑天王星，行动和变数容易别扭，宜放慢再决定。"
     },
     {
       "a": "月亮",
@@ -219,8 +255,8 @@ window.STARS_DATA = {
       "nature": "张力",
       "tone": "tense",
       "angle": 90,
-      "sep": 93.3,
-      "orbUsed": 3.3,
+      "sep": 86.1,
+      "orbUsed": 3.9,
       "orbMax": 6.0,
       "influence": "月亮刑金星，情绪和感情容易别扭，宜放慢再决定。"
     },
@@ -231,8 +267,8 @@ window.STARS_DATA = {
       "nature": "融合",
       "tone": "blend",
       "angle": 0,
-      "sep": 4.2,
-      "orbUsed": 4.2,
+      "sep": 4.3,
+      "orbUsed": 4.3,
       "orbMax": 8.0,
       "influence": "火星合木星，行动与机遇叠在一起，主题被放大。"
     },
@@ -243,8 +279,8 @@ window.STARS_DATA = {
       "nature": "和谐",
       "tone": "easy",
       "angle": 120,
-      "sep": 115.7,
-      "orbUsed": 4.3,
+      "sep": 115.2,
+      "orbUsed": 4.8,
       "orbMax": 6.0,
       "influence": "太阳拱海王星，自我能借直觉的力，推进较顺。"
     },
@@ -255,22 +291,22 @@ window.STARS_DATA = {
       "nature": "张力",
       "tone": "tense",
       "angle": 90,
-      "sep": 95.1,
-      "orbUsed": 5.1,
+      "sep": 95.4,
+      "orbUsed": 5.4,
       "orbMax": 6.0,
       "influence": "急性子上身，争执来得快，先降温。"
     },
     {
-      "a": "月亮",
-      "b": "水星",
+      "a": "太阳",
+      "b": "月亮",
       "aspect": "拱相",
       "nature": "和谐",
       "tone": "easy",
       "angle": 120,
-      "sep": 114.8,
-      "orbUsed": 5.2,
+      "sep": 125.7,
+      "orbUsed": 5.7,
       "orbMax": 6.0,
-      "influence": "月亮拱水星，情绪能借沟通的力，推进较顺。"
+      "influence": "内外顺气，适合把感觉落成行动。"
     },
     {
       "a": "土星",
@@ -286,69 +322,83 @@ window.STARS_DATA = {
     }
   ],
   "diary": {
-    "blessing": "圆月缺了一角，想被人暖到。天亮前能见到金星，感情上别急着下判断，先把自己安顿好。",
+    "blessing": "圆月缺了一角，想被看见被夸。东边能看到金星，说不清的直觉能帮你一把，也记得歇一口气。",
     "mod1": {
       "kicker": "天文学 · 月相",
       "title": "亏凸月",
-      "line": "亮面 84% · 渐亏",
+      "line": "亮面 79% · 渐亏",
       "hint": "查看今夜全部天象"
     },
     "mod2": {
       "kicker": "占星 · 月相相位",
-      "title": "刑相金星",
-      "line": "月亮刑金星，情绪和感情容易别扭，宜放慢再决定。",
+      "title": "拱相海王星",
+      "line": "月亮拱海王星，情绪能借直觉的力，推进较顺。",
       "hint": "查看日月金水火相位",
       "items": [
         {
           "a": "月亮",
-          "b": "金星",
-          "aspect": "刑相",
-          "nature": "张力",
-          "tone": "tense",
-          "angle": 90,
-          "sep": 93.3,
-          "orbUsed": 3.3,
-          "orbMax": 6.0,
-          "influence": "月亮刑金星，情绪和感情容易别扭，宜放慢再决定。",
-          "endsIn": "约 16 小时后结束",
-          "motion": "趋近精确"
-        },
-        {
-          "a": "月亮",
-          "b": "水星",
+          "b": "海王星",
           "aspect": "拱相",
           "nature": "和谐",
           "tone": "easy",
           "angle": 120,
-          "sep": 114.8,
-          "orbUsed": 5.2,
+          "sep": 119.0,
+          "orbUsed": 1.0,
           "orbMax": 6.0,
-          "influence": "月亮拱水星，情绪能借沟通的力，推进较顺。",
-          "endsIn": "约 2 小时后结束",
+          "influence": "月亮拱海王星，情绪能借直觉的力，推进较顺。",
+          "endsIn": "约 12 小时后结束",
           "motion": "正在分离"
+        },
+        {
+          "a": "月亮",
+          "b": "冥王星",
+          "aspect": "冲相",
+          "nature": "对峙",
+          "tone": "tense",
+          "angle": 180,
+          "sep": 177.4,
+          "orbUsed": 2.6,
+          "orbMax": 8.0,
+          "influence": "月亮冲冥王星，情绪与转化拉扯，需找中间点。",
+          "endsIn": "约 18 小时后结束",
+          "motion": "趋近精确"
+        },
+        {
+          "a": "月亮",
+          "b": "天王星",
+          "aspect": "六分相",
+          "nature": "顺畅",
+          "tone": "easy",
+          "angle": 60,
+          "sep": 57.1,
+          "orbUsed": 2.9,
+          "orbMax": 4.0,
+          "influence": "月亮六分天王星，情绪与变数有机会衔接，稍动即可。",
+          "endsIn": "约 12 小时后结束",
+          "motion": "趋近精确"
         }
       ]
     },
     "mod3": {
       "kicker": "占星 · 月亮星座",
-      "title": "巨蟹座",
-      "line": "月亮在巨蟹，心情偏柔软顾家，宜照顾、安内心。",
+      "title": "狮子座",
+      "line": "月亮在狮子，心情偏明亮自信，宜表达、被看见。",
       "hint": "查看日月金水火星座",
-      "sign": "巨蟹"
+      "sign": "狮子"
     },
     "astronomy": [
       {
         "kind": "moon",
         "label": "月相",
         "title": "亏凸月",
-        "caption": "亮面约84%，月龄约19日，渐亏。",
+        "caption": "亮面约79%，月龄约19日，渐亏。",
         "detail": "日落后向南天寻找最亮的月盘即可，今夜月色是主画面。"
       },
       {
         "kind": "planet",
         "label": "行星可见",
         "title": "金星东天可见",
-        "caption": "距日约39度，黎明前于东天寻找。",
+        "caption": "距日约40度，黎明前于东天寻找。",
         "detail": "金星是夜空里较稳的光点，可与月亮对照。"
       },
       {
@@ -362,7 +412,7 @@ window.STARS_DATA = {
         "kind": "planet",
         "label": "行星可见",
         "title": "木星东天可见",
-        "caption": "距日约99度，黎明前于东天寻找。",
+        "caption": "距日约100度，黎明前于东天寻找。",
         "detail": "木星是夜空里较稳的光点，可与月亮对照。"
       },
       {
@@ -404,31 +454,73 @@ window.STARS_DATA = {
     "moonAspects": [
       {
         "a": "月亮",
+        "b": "海王星",
+        "aspect": "拱相",
+        "nature": "和谐",
+        "tone": "easy",
+        "angle": 120,
+        "sep": 119.0,
+        "orbUsed": 1.0,
+        "orbMax": 6.0,
+        "influence": "月亮拱海王星，情绪能借直觉的力，推进较顺。",
+        "endsIn": "约 12 小时后结束",
+        "motion": "正在分离"
+      },
+      {
+        "a": "月亮",
+        "b": "冥王星",
+        "aspect": "冲相",
+        "nature": "对峙",
+        "tone": "tense",
+        "angle": 180,
+        "sep": 177.4,
+        "orbUsed": 2.6,
+        "orbMax": 8.0,
+        "influence": "月亮冲冥王星，情绪与转化拉扯，需找中间点。",
+        "endsIn": "约 18 小时后结束",
+        "motion": "趋近精确"
+      },
+      {
+        "a": "月亮",
+        "b": "天王星",
+        "aspect": "六分相",
+        "nature": "顺畅",
+        "tone": "easy",
+        "angle": 60,
+        "sep": 57.1,
+        "orbUsed": 2.9,
+        "orbMax": 4.0,
+        "influence": "月亮六分天王星，情绪与变数有机会衔接，稍动即可。",
+        "endsIn": "约 12 小时后结束",
+        "motion": "趋近精确"
+      },
+      {
+        "a": "月亮",
         "b": "金星",
         "aspect": "刑相",
         "nature": "张力",
         "tone": "tense",
         "angle": 90,
-        "sep": 93.3,
-        "orbUsed": 3.3,
+        "sep": 86.1,
+        "orbUsed": 3.9,
         "orbMax": 6.0,
         "influence": "月亮刑金星，情绪和感情容易别扭，宜放慢再决定。",
-        "endsIn": "约 16 小时后结束",
-        "motion": "趋近精确"
+        "endsIn": "约 4 小时后结束",
+        "motion": "正在分离"
       },
       {
-        "a": "月亮",
-        "b": "水星",
+        "a": "太阳",
+        "b": "月亮",
         "aspect": "拱相",
         "nature": "和谐",
         "tone": "easy",
         "angle": 120,
-        "sep": 114.8,
-        "orbUsed": 5.2,
+        "sep": 125.7,
+        "orbUsed": 5.7,
         "orbMax": 6.0,
-        "influence": "月亮拱水星，情绪能借沟通的力，推进较顺。",
-        "endsIn": "约 2 小时后结束",
-        "motion": "正在分离"
+        "influence": "内外顺气，适合把感觉落成行动。",
+        "endsIn": "约 22 小时后结束",
+        "motion": "趋近精确"
       }
     ],
     "personalAspects": [
@@ -439,12 +531,26 @@ window.STARS_DATA = {
         "nature": "顺畅",
         "tone": "easy",
         "angle": 60,
-        "sep": 59.8,
-        "orbUsed": 0.2,
+        "sep": 60.1,
+        "orbUsed": 0.1,
         "orbMax": 4.0,
         "influence": "金星六分木星，感情与机遇有机会衔接，稍动即可。",
-        "endsIn": "约 8 天后结束",
-        "motion": "趋近精确"
+        "endsIn": "约 7 天后结束",
+        "motion": "正在分离"
+      },
+      {
+        "a": "月亮",
+        "b": "海王星",
+        "aspect": "拱相",
+        "nature": "和谐",
+        "tone": "easy",
+        "angle": 120,
+        "sep": 119.0,
+        "orbUsed": 1.0,
+        "orbMax": 6.0,
+        "influence": "月亮拱海王星，情绪能借直觉的力，推进较顺。",
+        "endsIn": "约 12 小时后结束",
+        "motion": "正在分离"
       },
       {
         "a": "太阳",
@@ -453,11 +559,39 @@ window.STARS_DATA = {
         "nature": "和谐",
         "tone": "easy",
         "angle": 120,
-        "sep": 122.0,
-        "orbUsed": 2.0,
+        "sep": 121.5,
+        "orbUsed": 1.5,
         "orbMax": 6.0,
         "influence": "太阳拱土星，自我能借责任的力，推进较顺。",
         "endsIn": "约 8 天后结束",
+        "motion": "趋近精确"
+      },
+      {
+        "a": "火星",
+        "b": "天王星",
+        "aspect": "刑相",
+        "nature": "张力",
+        "tone": "tense",
+        "angle": 90,
+        "sep": 87.5,
+        "orbUsed": 2.5,
+        "orbMax": 6.0,
+        "influence": "火星刑天王星，行动和变数容易别扭，宜放慢再决定。",
+        "endsIn": "约 4 周后结束",
+        "motion": "趋近精确"
+      },
+      {
+        "a": "月亮",
+        "b": "冥王星",
+        "aspect": "冲相",
+        "nature": "对峙",
+        "tone": "tense",
+        "angle": 180,
+        "sep": 177.4,
+        "orbUsed": 2.6,
+        "orbMax": 8.0,
+        "influence": "月亮冲冥王星，情绪与转化拉扯，需找中间点。",
+        "endsIn": "约 18 小时后结束",
         "motion": "趋近精确"
       },
       {
@@ -467,12 +601,26 @@ window.STARS_DATA = {
         "nature": "对峙",
         "tone": "tense",
         "angle": 180,
-        "sep": 177.7,
-        "orbUsed": 2.3,
+        "sep": 177.1,
+        "orbUsed": 2.9,
         "orbMax": 8.0,
         "influence": "太阳冲天王星，自我与变数拉扯，需找中间点。",
-        "endsIn": "约 6 天后结束",
+        "endsIn": "约 5 天后结束",
         "motion": "正在分离"
+      },
+      {
+        "a": "月亮",
+        "b": "天王星",
+        "aspect": "六分相",
+        "nature": "顺畅",
+        "tone": "easy",
+        "angle": 60,
+        "sep": 57.1,
+        "orbUsed": 2.9,
+        "orbMax": 4.0,
+        "influence": "月亮六分天王星，情绪与变数有机会衔接，稍动即可。",
+        "endsIn": "约 12 小时后结束",
+        "motion": "趋近精确"
       },
       {
         "a": "太阳",
@@ -481,26 +629,12 @@ window.STARS_DATA = {
         "nature": "顺畅",
         "tone": "easy",
         "angle": 60,
-        "sep": 57.4,
-        "orbUsed": 2.6,
+        "sep": 56.9,
+        "orbUsed": 3.1,
         "orbMax": 4.0,
         "influence": "太阳六分冥王星，自我与转化有机会衔接，稍动即可。",
-        "endsIn": "约 2 天后结束",
+        "endsIn": "约 1 天后结束",
         "motion": "正在分离"
-      },
-      {
-        "a": "火星",
-        "b": "天王星",
-        "aspect": "刑相",
-        "nature": "张力",
-        "tone": "tense",
-        "angle": 90,
-        "sep": 87.3,
-        "orbUsed": 2.7,
-        "orbMax": 6.0,
-        "influence": "火星刑天王星，行动和变数容易别扭，宜放慢再决定。",
-        "endsIn": "约 4 周后结束",
-        "motion": "趋近精确"
       },
       {
         "a": "月亮",
@@ -509,12 +643,12 @@ window.STARS_DATA = {
         "nature": "张力",
         "tone": "tense",
         "angle": 90,
-        "sep": 93.3,
-        "orbUsed": 3.3,
+        "sep": 86.1,
+        "orbUsed": 3.9,
         "orbMax": 6.0,
         "influence": "月亮刑金星，情绪和感情容易别扭，宜放慢再决定。",
-        "endsIn": "约 16 小时后结束",
-        "motion": "趋近精确"
+        "endsIn": "约 4 小时后结束",
+        "motion": "正在分离"
       },
       {
         "a": "火星",
@@ -523,8 +657,8 @@ window.STARS_DATA = {
         "nature": "融合",
         "tone": "blend",
         "angle": 0,
-        "sep": 4.2,
-        "orbUsed": 4.2,
+        "sep": 4.3,
+        "orbUsed": 4.3,
         "orbMax": 8.0,
         "influence": "火星合木星，行动与机遇叠在一起，主题被放大。",
         "endsIn": "约 2 周后结束",
@@ -537,11 +671,11 @@ window.STARS_DATA = {
         "nature": "和谐",
         "tone": "easy",
         "angle": 120,
-        "sep": 115.7,
-        "orbUsed": 4.3,
+        "sep": 115.2,
+        "orbUsed": 4.8,
         "orbMax": 6.0,
         "influence": "太阳拱海王星，自我能借直觉的力，推进较顺。",
-        "endsIn": "约 2 天后结束",
+        "endsIn": "约 1 天后结束",
         "motion": "正在分离"
       },
       {
@@ -551,26 +685,26 @@ window.STARS_DATA = {
         "nature": "张力",
         "tone": "tense",
         "angle": 90,
-        "sep": 95.1,
-        "orbUsed": 5.1,
+        "sep": 95.4,
+        "orbUsed": 5.4,
         "orbMax": 6.0,
         "influence": "急性子上身，争执来得快，先降温。",
-        "endsIn": "约 2 天后结束",
+        "endsIn": "约 1 天后结束",
         "motion": "正在分离"
       },
       {
-        "a": "月亮",
-        "b": "水星",
+        "a": "太阳",
+        "b": "月亮",
         "aspect": "拱相",
         "nature": "和谐",
         "tone": "easy",
         "angle": 120,
-        "sep": 114.8,
-        "orbUsed": 5.2,
+        "sep": 125.7,
+        "orbUsed": 5.7,
         "orbMax": 6.0,
-        "influence": "月亮拱水星，情绪能借沟通的力，推进较顺。",
-        "endsIn": "约 2 小时后结束",
-        "motion": "正在分离"
+        "influence": "内外顺气，适合把感觉落成行动。",
+        "endsIn": "约 22 小时后结束",
+        "motion": "趋近精确"
       }
     ],
     "personalSigns": [
@@ -578,39 +712,39 @@ window.STARS_DATA = {
         "name": "太阳",
         "sign": "射手",
         "label": "射手座6°",
-        "deg": 5.9,
+        "deg": 6.4,
         "influence": "太阳在射手，自我气质偏开阔向远，宜学习、看远方。"
       },
       {
         "name": "月亮",
-        "sign": "巨蟹",
-        "label": "巨蟹座23°",
-        "deg": 23.2,
-        "influence": "月亮在巨蟹，心情偏柔软顾家，宜照顾、安内心。"
+        "sign": "狮子",
+        "label": "狮子座1°",
+        "deg": 0.7,
+        "influence": "月亮在狮子，心情偏明亮自信，宜表达、被看见。"
       },
       {
         "name": "水星",
         "sign": "天蝎",
-        "label": "天蝎座18°",
-        "deg": 18.0,
+        "label": "天蝎座19°",
+        "deg": 18.7,
         "influence": "水星在天蝎，沟通与思绪偏深沉专注，宜深耕、少试探。"
       },
       {
         "name": "金星",
         "sign": "天秤",
         "label": "天秤座27°",
-        "deg": 26.5,
+        "deg": 26.8,
         "influence": "金星在天秤，审美与感情偏讲究和谐，宜协商、求平衡。"
       },
       {
         "name": "火星",
         "sign": "处女",
         "label": "处女座1°",
-        "deg": 0.9,
+        "deg": 1.1,
         "influence": "火星在处女，行动欲偏细致清明，宜整理、求精确。"
       }
     ],
     "outerSignChanges": []
   },
-  "updatedAt": "2026-11-28 12:03"
+  "updatedAt": "2026-11-29 00:19"
 };
