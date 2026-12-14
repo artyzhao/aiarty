@@ -3,13 +3,13 @@ window.STARS_DATA = {
   "weekday": "星期一",
   "lunar": "农历冬月初六",
   "moonPhase": "蛾眉月",
-  "moonIllumination": "21%",
-  "moonFraction": 0.2053,
+  "moonIllumination": "22%",
+  "moonFraction": 0.2234,
   "waxing": true,
   "sky": [
     {
       "title": "蛾眉月在水瓶",
-      "caption": "蛾眉月约21%，日落后南天可见。",
+      "caption": "蛾眉月约22%，日落后南天可见。",
       "image": "stars/today-1.svg",
       "alt": "蛾眉月位于水瓶座"
     },
@@ -36,41 +36,41 @@ window.STARS_DATA = {
   "bodies": [
     {
       "name": "太阳",
-      "lon": 261.95,
+      "lon": 262.19,
       "sign": "射手",
-      "deg": 22.0,
+      "deg": 22.2,
       "label": "射手座22°",
       "meaning": "自我"
     },
     {
       "name": "月亮",
-      "lon": 315.84,
+      "lon": 318.6,
       "sign": "水瓶",
-      "deg": 15.8,
-      "label": "水瓶座16°",
+      "deg": 18.6,
+      "label": "水瓶座19°",
       "meaning": "情绪"
     },
     {
       "name": "水星",
-      "lon": 251.63,
+      "lon": 251.98,
       "sign": "射手",
-      "deg": 11.6,
+      "deg": 12.0,
       "label": "射手座12°",
       "meaning": "沟通"
     },
     {
       "name": "金星",
-      "lon": 216.99,
+      "lon": 217.18,
       "sign": "天蝎",
-      "deg": 7.0,
+      "deg": 7.2,
       "label": "天蝎座7°",
       "meaning": "感情"
     },
     {
       "name": "火星",
-      "lon": 156.2,
+      "lon": 156.26,
       "sign": "处女",
-      "deg": 6.2,
+      "deg": 6.3,
       "label": "处女座6°",
       "meaning": "行动"
     },
@@ -108,7 +108,7 @@ window.STARS_DATA = {
     },
     {
       "name": "冥王星",
-      "lon": 303.64,
+      "lon": 303.65,
       "sign": "水瓶",
       "deg": 3.6,
       "label": "水瓶座4°",
@@ -135,8 +135,8 @@ window.STARS_DATA = {
       "nature": "顺畅",
       "tone": "easy",
       "angle": 60,
-      "sep": 60.8,
-      "orbUsed": 0.8,
+      "sep": 60.9,
+      "orbUsed": 0.9,
       "orbMax": 4.0,
       "influence": "金星六分火星，感情与行动有机会衔接，稍动即可。"
     },
@@ -183,10 +183,22 @@ window.STARS_DATA = {
       "nature": "张力",
       "tone": "tense",
       "angle": 90,
-      "sep": 86.6,
-      "orbUsed": 3.4,
+      "sep": 86.5,
+      "orbUsed": 3.5,
       "orbMax": 6.0,
       "influence": "金星刑冥王星，感情和转化容易别扭，宜放慢再决定。"
+    },
+    {
+      "a": "太阳",
+      "b": "月亮",
+      "aspect": "六分相",
+      "nature": "顺畅",
+      "tone": "easy",
+      "angle": 60,
+      "sep": 56.4,
+      "orbUsed": 3.6,
+      "orbMax": 4.0,
+      "influence": "太阳六分月亮，自我与情绪有机会衔接，稍动即可。"
     },
     {
       "a": "水星",
@@ -195,8 +207,8 @@ window.STARS_DATA = {
       "nature": "和谐",
       "tone": "easy",
       "angle": 120,
-      "sep": 116.2,
-      "orbUsed": 3.8,
+      "sep": 115.9,
+      "orbUsed": 4.1,
       "orbMax": 6.0,
       "influence": "水星拱土星，沟通能借责任的力，推进较顺。"
     },
@@ -207,8 +219,8 @@ window.STARS_DATA = {
       "nature": "和谐",
       "tone": "easy",
       "angle": 120,
-      "sep": 114.9,
-      "orbUsed": 5.1,
+      "sep": 115.1,
+      "orbUsed": 4.9,
       "orbMax": 6.0,
       "influence": "太阳拱木星，自我能借机遇的力，推进较顺。"
     },
@@ -219,8 +231,8 @@ window.STARS_DATA = {
       "nature": "张力",
       "tone": "tense",
       "angle": 90,
-      "sep": 95.4,
-      "orbUsed": 5.4,
+      "sep": 95.7,
+      "orbUsed": 5.7,
       "orbMax": 6.0,
       "influence": "言辞带刺，发出去前先停一秒。"
     },
@@ -250,19 +262,34 @@ window.STARS_DATA = {
     }
   ],
   "diary": {
-    "blessing": "月牙还细细的，心情想自由一点。这几天能看流星，今晚心情比较由自己做主，给自己留点空间。",
+    "blessing": "月牙还细细的，心情想自由一点。这几天能看流星，做事和心情对得上，给自己留点空间。",
     "mod1": {
       "kicker": "天文学 · 月相",
       "title": "蛾眉月",
-      "line": "亮面 21% · 渐盈",
+      "line": "亮面 22% · 渐盈",
       "hint": "查看今夜全部天象"
     },
     "mod2": {
       "kicker": "占星 · 月相相位",
-      "title": "无主要相位",
-      "line": "今日月亮未入主要相位，心绪较自主。",
+      "title": "六分相太阳",
+      "line": "太阳六分月亮，自我与情绪有机会衔接，稍动即可。",
       "hint": "查看日月金水火相位",
-      "items": []
+      "items": [
+        {
+          "a": "太阳",
+          "b": "月亮",
+          "aspect": "六分相",
+          "nature": "顺畅",
+          "tone": "easy",
+          "angle": 60,
+          "sep": 56.4,
+          "orbUsed": 3.6,
+          "orbMax": 4.0,
+          "influence": "太阳六分月亮，自我与情绪有机会衔接，稍动即可。",
+          "endsIn": "约 17 小时后结束",
+          "motion": "趋近精确"
+        }
+      ]
     },
     "mod3": {
       "kicker": "占星 · 月亮星座",
@@ -276,7 +303,7 @@ window.STARS_DATA = {
         "kind": "moon",
         "label": "月相",
         "title": "蛾眉月",
-        "caption": "亮面约21%，月龄约4日，渐盈。",
+        "caption": "亮面约22%，月龄约5日，渐盈。",
         "detail": "日落后向南天寻找最亮的月盘即可，今夜月色是主画面。"
       },
       {
@@ -329,7 +356,22 @@ window.STARS_DATA = {
         "detail": "距日太近的行星会淹没在晨昏光里，距日较远才容易看见。"
       }
     ],
-    "moonAspects": [],
+    "moonAspects": [
+      {
+        "a": "太阳",
+        "b": "月亮",
+        "aspect": "六分相",
+        "nature": "顺畅",
+        "tone": "easy",
+        "angle": 60,
+        "sep": 56.4,
+        "orbUsed": 3.6,
+        "orbMax": 4.0,
+        "influence": "太阳六分月亮，自我与情绪有机会衔接，稍动即可。",
+        "endsIn": "约 17 小时后结束",
+        "motion": "趋近精确"
+      }
+    ],
     "personalAspects": [
       {
         "a": "金星",
@@ -338,8 +380,8 @@ window.STARS_DATA = {
         "nature": "顺畅",
         "tone": "easy",
         "angle": 60,
-        "sep": 60.8,
-        "orbUsed": 0.8,
+        "sep": 60.9,
+        "orbUsed": 0.9,
         "orbMax": 4.0,
         "influence": "金星六分火星，感情与行动有机会衔接，稍动即可。",
         "endsIn": "约 6 天后结束",
@@ -366,12 +408,26 @@ window.STARS_DATA = {
         "nature": "张力",
         "tone": "tense",
         "angle": 90,
-        "sep": 86.6,
-        "orbUsed": 3.4,
+        "sep": 86.5,
+        "orbUsed": 3.5,
         "orbMax": 6.0,
         "influence": "金星刑冥王星，感情和转化容易别扭，宜放慢再决定。",
-        "endsIn": "约 4 天后结束",
+        "endsIn": "约 3 天后结束",
         "motion": "正在分离"
+      },
+      {
+        "a": "太阳",
+        "b": "月亮",
+        "aspect": "六分相",
+        "nature": "顺畅",
+        "tone": "easy",
+        "angle": 60,
+        "sep": 56.4,
+        "orbUsed": 3.6,
+        "orbMax": 4.0,
+        "influence": "太阳六分月亮，自我与情绪有机会衔接，稍动即可。",
+        "endsIn": "约 17 小时后结束",
+        "motion": "趋近精确"
       },
       {
         "a": "水星",
@@ -380,11 +436,11 @@ window.STARS_DATA = {
         "nature": "和谐",
         "tone": "easy",
         "angle": 120,
-        "sep": 116.2,
-        "orbUsed": 3.8,
+        "sep": 115.9,
+        "orbUsed": 4.1,
         "orbMax": 6.0,
         "influence": "水星拱土星，沟通能借责任的力，推进较顺。",
-        "endsIn": "约 2 天后结束",
+        "endsIn": "约 1 天后结束",
         "motion": "正在分离"
       },
       {
@@ -394,8 +450,8 @@ window.STARS_DATA = {
         "nature": "和谐",
         "tone": "easy",
         "angle": 120,
-        "sep": 114.9,
-        "orbUsed": 5.1,
+        "sep": 115.1,
+        "orbUsed": 4.9,
         "orbMax": 6.0,
         "influence": "太阳拱木星，自我能借机遇的力，推进较顺。",
         "endsIn": "约 11 天后结束",
@@ -408,8 +464,8 @@ window.STARS_DATA = {
         "nature": "张力",
         "tone": "tense",
         "angle": 90,
-        "sep": 95.4,
-        "orbUsed": 5.4,
+        "sep": 95.7,
+        "orbUsed": 5.7,
         "orbMax": 6.0,
         "influence": "言辞带刺，发出去前先停一秒。",
         "endsIn": "约 12 小时后结束",
@@ -421,39 +477,39 @@ window.STARS_DATA = {
         "name": "太阳",
         "sign": "射手",
         "label": "射手座22°",
-        "deg": 22.0,
+        "deg": 22.2,
         "influence": "太阳在射手，自我气质偏开阔向远，宜学习、看远方。"
       },
       {
         "name": "月亮",
         "sign": "水瓶",
-        "label": "水瓶座16°",
-        "deg": 15.8,
+        "label": "水瓶座19°",
+        "deg": 18.6,
         "influence": "月亮在水瓶，心情偏跳脱独立，宜创新、留空间。"
       },
       {
         "name": "水星",
         "sign": "射手",
         "label": "射手座12°",
-        "deg": 11.6,
+        "deg": 12.0,
         "influence": "水星在射手，沟通与思绪偏开阔向远，宜学习、看远方。"
       },
       {
         "name": "金星",
         "sign": "天蝎",
         "label": "天蝎座7°",
-        "deg": 7.0,
+        "deg": 7.2,
         "influence": "金星在天蝎，审美与感情偏深沉专注，宜深耕、少试探。"
       },
       {
         "name": "火星",
         "sign": "处女",
         "label": "处女座6°",
-        "deg": 6.2,
+        "deg": 6.3,
         "influence": "火星在处女，行动欲偏细致清明，宜整理、求精确。"
       }
     ],
     "outerSignChanges": []
   },
-  "updatedAt": "2026-12-14 06:59"
+  "updatedAt": "2026-12-14 12:29"
 };
