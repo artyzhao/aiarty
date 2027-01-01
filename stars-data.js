@@ -1,15 +1,15 @@
 window.STARS_DATA = {
-  "date": "2027-01-01",
-  "weekday": "星期五",
-  "lunar": "农历冬月廿四",
+  "date": "2027-01-02",
+  "weekday": "星期六",
+  "lunar": "农历冬月廿五",
   "moonPhase": "残月",
-  "moonIllumination": "32%",
-  "moonFraction": 0.3207,
+  "moonIllumination": "30%",
+  "moonFraction": 0.3009,
   "waxing": false,
   "sky": [
     {
       "title": "残月在天蝎",
-      "caption": "残月约32%，日落后南天可见。",
+      "caption": "残月约30%，日落后南天可见。",
       "image": "stars/today-1.svg",
       "alt": "残月位于天蝎座"
     },
@@ -36,47 +36,47 @@ window.STARS_DATA = {
   "bodies": [
     {
       "name": "太阳",
-      "lon": 281.0,
+      "lon": 281.22,
       "sign": "摩羯",
-      "deg": 11.0,
+      "deg": 11.2,
       "label": "摩羯座11°",
       "meaning": "自我"
     },
     {
       "name": "月亮",
-      "lon": 212.02,
+      "lon": 214.68,
       "sign": "天蝎",
-      "deg": 2.0,
-      "label": "天蝎座2°",
+      "deg": 4.7,
+      "label": "天蝎座5°",
       "meaning": "情绪"
     },
     {
       "name": "水星",
-      "lon": 280.98,
+      "lon": 281.31,
       "sign": "摩羯",
-      "deg": 11.0,
+      "deg": 11.3,
       "label": "摩羯座11°",
       "meaning": "沟通"
     },
     {
       "name": "金星",
-      "lon": 234.16,
+      "lon": 234.37,
       "sign": "天蝎",
-      "deg": 24.2,
+      "deg": 24.4,
       "label": "天蝎座24°",
       "meaning": "感情"
     },
     {
       "name": "火星",
-      "lon": 159.94,
+      "lon": 159.96,
       "sign": "处女",
-      "deg": 9.9,
+      "deg": 10.0,
       "label": "处女座10°",
       "meaning": "行动"
     },
     {
       "name": "木星",
-      "lon": 146.42,
+      "lon": 146.41,
       "sign": "狮子",
       "deg": 26.4,
       "label": "狮子座26°",
@@ -84,15 +84,15 @@ window.STARS_DATA = {
     },
     {
       "name": "土星",
-      "lon": 8.25,
+      "lon": 8.26,
       "sign": "白羊",
-      "deg": 8.2,
+      "deg": 8.3,
       "label": "白羊座8°",
       "meaning": "责任"
     },
     {
       "name": "天王星",
-      "lon": 62.29,
+      "lon": 62.28,
       "sign": "双子",
       "deg": 2.3,
       "label": "双子座2°",
@@ -108,7 +108,7 @@ window.STARS_DATA = {
     },
     {
       "name": "冥王星",
-      "lon": 304.16,
+      "lon": 304.17,
       "sign": "水瓶",
       "deg": 4.2,
       "label": "水瓶座4°",
@@ -123,10 +123,22 @@ window.STARS_DATA = {
       "nature": "融合",
       "tone": "blend",
       "angle": 0,
-      "sep": 0.0,
-      "orbUsed": 0.0,
+      "sep": 0.1,
+      "orbUsed": 0.1,
       "orbMax": 8.0,
       "influence": "脑子亮、话也密，适合想清楚再开口。"
+    },
+    {
+      "a": "月亮",
+      "b": "冥王星",
+      "aspect": "刑相",
+      "nature": "张力",
+      "tone": "tense",
+      "angle": 90,
+      "sep": 89.5,
+      "orbUsed": 0.5,
+      "orbMax": 6.0,
+      "influence": "月亮刑冥王星，情绪和转化容易别扭，宜放慢再决定。"
     },
     {
       "a": "天王星",
@@ -141,28 +153,28 @@ window.STARS_DATA = {
       "influence": "天王星六分海王星，变数与直觉有机会衔接，稍动即可。"
     },
     {
-      "a": "水星",
-      "b": "火星",
-      "aspect": "拱相",
-      "nature": "和谐",
-      "tone": "easy",
-      "angle": 120,
-      "sep": 121.0,
-      "orbUsed": 1.0,
-      "orbMax": 6.0,
-      "influence": "水星拱火星，沟通能借行动的力，推进较顺。"
-    },
-    {
       "a": "太阳",
       "b": "火星",
       "aspect": "拱相",
       "nature": "和谐",
       "tone": "easy",
       "angle": 120,
-      "sep": 121.1,
-      "orbUsed": 1.1,
+      "sep": 121.3,
+      "orbUsed": 1.3,
       "orbMax": 6.0,
       "influence": "太阳拱火星，自我能借行动的力，推进较顺。"
+    },
+    {
+      "a": "水星",
+      "b": "火星",
+      "aspect": "拱相",
+      "nature": "和谐",
+      "tone": "easy",
+      "angle": 120,
+      "sep": 121.3,
+      "orbUsed": 1.3,
+      "orbMax": 6.0,
+      "influence": "水星拱火星，沟通能借行动的力，推进较顺。"
     },
     {
       "a": "天王星",
@@ -177,26 +189,14 @@ window.STARS_DATA = {
       "influence": "天王星拱冥王星，变数能借转化的力，推进较顺。"
     },
     {
-      "a": "月亮",
-      "b": "冥王星",
-      "aspect": "刑相",
-      "nature": "张力",
-      "tone": "tense",
-      "angle": 90,
-      "sep": 92.1,
-      "orbUsed": 2.1,
-      "orbMax": 6.0,
-      "influence": "月亮刑冥王星，情绪和转化容易别扭，宜放慢再决定。"
-    },
-    {
       "a": "金星",
       "b": "木星",
       "aspect": "刑相",
       "nature": "张力",
       "tone": "tense",
       "angle": 90,
-      "sep": 87.7,
-      "orbUsed": 2.3,
+      "sep": 88.0,
+      "orbUsed": 2.0,
       "orbMax": 6.0,
       "influence": "金星刑木星，感情和机遇容易别扭，宜放慢再决定。"
     },
@@ -213,28 +213,28 @@ window.STARS_DATA = {
       "influence": "海王星六分冥王星，直觉与转化有机会衔接，稍动即可。"
     },
     {
-      "a": "水星",
-      "b": "土星",
-      "aspect": "刑相",
-      "nature": "张力",
-      "tone": "tense",
-      "angle": 90,
-      "sep": 87.3,
-      "orbUsed": 2.7,
-      "orbMax": 6.0,
-      "influence": "水星刑土星，沟通和责任容易别扭，宜放慢再决定。"
-    },
-    {
       "a": "太阳",
       "b": "土星",
       "aspect": "刑相",
       "nature": "张力",
       "tone": "tense",
       "angle": 90,
-      "sep": 87.2,
-      "orbUsed": 2.8,
+      "sep": 87.0,
+      "orbUsed": 3.0,
       "orbMax": 6.0,
       "influence": "太阳刑土星，自我和责任容易别扭，宜放慢再决定。"
+    },
+    {
+      "a": "水星",
+      "b": "土星",
+      "aspect": "刑相",
+      "nature": "张力",
+      "tone": "tense",
+      "angle": 90,
+      "sep": 86.9,
+      "orbUsed": 3.1,
+      "orbMax": 6.0,
+      "influence": "水星刑土星，沟通和责任容易别扭，宜放慢再决定。"
     },
     {
       "a": "木星",
@@ -259,6 +259,18 @@ window.STARS_DATA = {
       "orbUsed": 6.5,
       "orbMax": 8.0,
       "influence": "土星合海王星，责任与直觉叠在一起，主题被放大。"
+    },
+    {
+      "a": "金星",
+      "b": "天王星",
+      "aspect": "冲相",
+      "nature": "对峙",
+      "tone": "tense",
+      "angle": 180,
+      "sep": 172.1,
+      "orbUsed": 7.9,
+      "orbMax": 8.0,
+      "influence": "金星冲天王星，感情与变数拉扯，需找中间点。"
     }
   ],
   "diary": {
@@ -266,7 +278,7 @@ window.STARS_DATA = {
     "mod1": {
       "kicker": "天文学 · 月相",
       "title": "残月",
-      "line": "亮面 32% · 渐亏",
+      "line": "亮面 30% · 渐亏",
       "hint": "查看今夜全部天象"
     },
     "mod2": {
@@ -282,12 +294,12 @@ window.STARS_DATA = {
           "nature": "张力",
           "tone": "tense",
           "angle": 90,
-          "sep": 92.1,
-          "orbUsed": 2.1,
+          "sep": 89.5,
+          "orbUsed": 0.5,
           "orbMax": 6.0,
           "influence": "月亮刑冥王星，情绪和转化容易别扭，宜放慢再决定。",
-          "endsIn": "约 16 小时后结束",
-          "motion": "趋近精确"
+          "endsIn": "约 11 小时后结束",
+          "motion": "正在分离"
         }
       ]
     },
@@ -303,15 +315,8 @@ window.STARS_DATA = {
         "kind": "moon",
         "label": "月相",
         "title": "残月",
-        "caption": "亮面约32%，月龄约24日，渐亏。",
+        "caption": "亮面约30%，月龄约24日，渐亏。",
         "detail": "日落后向南天寻找最亮的月盘即可，今夜月色是主画面。"
-      },
-      {
-        "kind": "moon-star",
-        "label": "月与恒星",
-        "title": "月近角宿一",
-        "caption": "相距约8度，同在月旁夜空。",
-        "detail": "角宿一是较亮的恒星，月明时需稍避月光再辨认。"
       },
       {
         "kind": "planet",
@@ -378,12 +383,12 @@ window.STARS_DATA = {
         "nature": "张力",
         "tone": "tense",
         "angle": 90,
-        "sep": 92.1,
-        "orbUsed": 2.1,
+        "sep": 89.5,
+        "orbUsed": 0.5,
         "orbMax": 6.0,
         "influence": "月亮刑冥王星，情绪和转化容易别扭，宜放慢再决定。",
-        "endsIn": "约 16 小时后结束",
-        "motion": "趋近精确"
+        "endsIn": "约 11 小时后结束",
+        "motion": "正在分离"
       }
     ],
     "personalAspects": [
@@ -394,39 +399,11 @@ window.STARS_DATA = {
         "nature": "融合",
         "tone": "blend",
         "angle": 0,
-        "sep": 0.0,
-        "orbUsed": 0.0,
+        "sep": 0.1,
+        "orbUsed": 0.1,
         "orbMax": 8.0,
         "influence": "脑子亮、话也密，适合想清楚再开口。",
         "endsIn": "约 2 周后结束",
-        "motion": "正在分离"
-      },
-      {
-        "a": "水星",
-        "b": "火星",
-        "aspect": "拱相",
-        "nature": "和谐",
-        "tone": "easy",
-        "angle": 120,
-        "sep": 121.0,
-        "orbUsed": 1.0,
-        "orbMax": 6.0,
-        "influence": "水星拱火星，沟通能借行动的力，推进较顺。",
-        "endsIn": "约 4 天后结束",
-        "motion": "正在分离"
-      },
-      {
-        "a": "太阳",
-        "b": "火星",
-        "aspect": "拱相",
-        "nature": "和谐",
-        "tone": "easy",
-        "angle": 120,
-        "sep": 121.1,
-        "orbUsed": 1.1,
-        "orbMax": 6.0,
-        "influence": "太阳拱火星，自我能借行动的力，推进较顺。",
-        "endsIn": "约 6 天后结束",
         "motion": "正在分离"
       },
       {
@@ -436,12 +413,40 @@ window.STARS_DATA = {
         "nature": "张力",
         "tone": "tense",
         "angle": 90,
-        "sep": 92.1,
-        "orbUsed": 2.1,
+        "sep": 89.5,
+        "orbUsed": 0.5,
         "orbMax": 6.0,
         "influence": "月亮刑冥王星，情绪和转化容易别扭，宜放慢再决定。",
-        "endsIn": "约 16 小时后结束",
-        "motion": "趋近精确"
+        "endsIn": "约 11 小时后结束",
+        "motion": "正在分离"
+      },
+      {
+        "a": "太阳",
+        "b": "火星",
+        "aspect": "拱相",
+        "nature": "和谐",
+        "tone": "easy",
+        "angle": 120,
+        "sep": 121.3,
+        "orbUsed": 1.3,
+        "orbMax": 6.0,
+        "influence": "太阳拱火星，自我能借行动的力，推进较顺。",
+        "endsIn": "约 5 天后结束",
+        "motion": "正在分离"
+      },
+      {
+        "a": "水星",
+        "b": "火星",
+        "aspect": "拱相",
+        "nature": "和谐",
+        "tone": "easy",
+        "angle": 120,
+        "sep": 121.3,
+        "orbUsed": 1.3,
+        "orbMax": 6.0,
+        "influence": "水星拱火星，沟通能借行动的力，推进较顺。",
+        "endsIn": "约 3 天后结束",
+        "motion": "正在分离"
       },
       {
         "a": "金星",
@@ -450,26 +455,12 @@ window.STARS_DATA = {
         "nature": "张力",
         "tone": "tense",
         "angle": 90,
-        "sep": 87.7,
-        "orbUsed": 2.3,
+        "sep": 88.0,
+        "orbUsed": 2.0,
         "orbMax": 6.0,
         "influence": "金星刑木星，感情和机遇容易别扭，宜放慢再决定。",
         "endsIn": "约 8 天后结束",
         "motion": "趋近精确"
-      },
-      {
-        "a": "水星",
-        "b": "土星",
-        "aspect": "刑相",
-        "nature": "张力",
-        "tone": "tense",
-        "angle": 90,
-        "sep": 87.3,
-        "orbUsed": 2.7,
-        "orbMax": 6.0,
-        "influence": "水星刑土星，沟通和责任容易别扭，宜放慢再决定。",
-        "endsIn": "约 2 天后结束",
-        "motion": "正在分离"
       },
       {
         "a": "太阳",
@@ -478,12 +469,40 @@ window.STARS_DATA = {
         "nature": "张力",
         "tone": "tense",
         "angle": 90,
-        "sep": 87.2,
-        "orbUsed": 2.8,
+        "sep": 87.0,
+        "orbUsed": 3.0,
         "orbMax": 6.0,
         "influence": "太阳刑土星，自我和责任容易别扭，宜放慢再决定。",
-        "endsIn": "约 4 天后结束",
+        "endsIn": "约 3 天后结束",
         "motion": "正在分离"
+      },
+      {
+        "a": "水星",
+        "b": "土星",
+        "aspect": "刑相",
+        "nature": "张力",
+        "tone": "tense",
+        "angle": 90,
+        "sep": 86.9,
+        "orbUsed": 3.1,
+        "orbMax": 6.0,
+        "influence": "水星刑土星，沟通和责任容易别扭，宜放慢再决定。",
+        "endsIn": "约 2 天后结束",
+        "motion": "正在分离"
+      },
+      {
+        "a": "金星",
+        "b": "天王星",
+        "aspect": "冲相",
+        "nature": "对峙",
+        "tone": "tense",
+        "angle": 180,
+        "sep": 172.1,
+        "orbUsed": 7.9,
+        "orbMax": 8.0,
+        "influence": "金星冲天王星，感情与变数拉扯，需找中间点。",
+        "endsIn": "约 2 周后结束",
+        "motion": "趋近精确"
       }
     ],
     "personalSigns": [
@@ -491,39 +510,39 @@ window.STARS_DATA = {
         "name": "太阳",
         "sign": "摩羯",
         "label": "摩羯座11°",
-        "deg": 11.0,
+        "deg": 11.2,
         "influence": "太阳在摩羯，自我气质偏克制有序，宜规划、扛责任。"
       },
       {
         "name": "月亮",
         "sign": "天蝎",
-        "label": "天蝎座2°",
-        "deg": 2.0,
+        "label": "天蝎座5°",
+        "deg": 4.7,
         "influence": "月亮在天蝎，心情偏深沉专注，宜深耕、少试探。"
       },
       {
         "name": "水星",
         "sign": "摩羯",
         "label": "摩羯座11°",
-        "deg": 11.0,
+        "deg": 11.3,
         "influence": "水星在摩羯，沟通与思绪偏克制有序，宜规划、扛责任。"
       },
       {
         "name": "金星",
         "sign": "天蝎",
         "label": "天蝎座24°",
-        "deg": 24.2,
+        "deg": 24.4,
         "influence": "金星在天蝎，审美与感情偏深沉专注，宜深耕、少试探。"
       },
       {
         "name": "火星",
         "sign": "处女",
         "label": "处女座10°",
-        "deg": 9.9,
+        "deg": 10.0,
         "influence": "火星在处女，行动欲偏细致清明，宜整理、求精确。"
       }
     ],
     "outerSignChanges": []
   },
-  "updatedAt": "2027-01-01 23:57"
+  "updatedAt": "2027-01-02 04:57"
 };
